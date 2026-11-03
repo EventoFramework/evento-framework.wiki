@@ -148,7 +148,7 @@ Changing any of these signatures requires a major version bump:
 
 By submitting a pull request you agree that your contribution is licensed under the project's
 [dual licence](https://github.com/EventoFramework/evento-framework/blob/main/LICENSE.txt) —
-AGPL-3.0 for open source, commercial licence for proprietary use.
+Client libraries under Apache-2.0, everything else under Apache-2.0 with the Commons Clause: see `LICENSE.txt`.
 
 ---
 

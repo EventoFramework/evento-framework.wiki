@@ -1,3 +1,5 @@
+[![Evento: the Java framework to build RECQ architectures](assets/headline.png)](https://www.eventoframework.com/)
+
 # Evento Framework Wiki
 
 **Evento** is a Java framework for building distributed, event-sourced CQRS systems on the
@@ -12,7 +14,7 @@ path, see the user documentation at **[docs.eventoframework.com](https://docs.ev
 |---|---|
 | **Current release** | `v2.4.0` |
 | **Toolchain** | JDK 25 · Gradle 9.6.1 · Spring Boot 4.1.0 |
-| **Licence** | AGPL-3.0 or commercial — see [LICENSE.txt](https://github.com/EventoFramework/evento-framework/blob/main/LICENSE.txt) |
+| **Licence** | Client libraries Apache-2.0, everything else Apache-2.0 with the Commons Clause — see [LICENSE.txt](https://github.com/EventoFramework/evento-framework/blob/main/LICENSE.txt) |
 | **Artifacts** | [Maven Central](https://central.sonatype.com/artifact/com.eventoframework/evento-bundle) · [Docker Hub](https://hub.docker.com/r/eventoframework/evento-server) |
 
 ---
